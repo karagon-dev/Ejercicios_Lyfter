@@ -5,7 +5,7 @@ class BankAccount:
     def deposit_money(self, amount):
         if amount <= 0:
             print("No puede depositar montos menores a 1")
-        self.balance += amount
+        else: self.balance += amount
         
     def withdraw_money(self, amount):
         if self.balance < amount:
